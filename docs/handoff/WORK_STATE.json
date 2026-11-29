@@ -1,20 +1,21 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-19T17:33:02+09:00",
+  "updated_at": "2026-11-29T22:24:49+09:00",
   "updated_by": "codex",
-  "branch": "codex/lip-segment-editor-20261119",
-  "head_at_update": "82f5bd9",
+  "branch": "codex/studio-port-roadmap-20261129",
+  "head_at_update": "3f83ac5",
   "current": {
-    "task": "順4 PMX口形下書きの区間分割・削除・取消",
+    "task": "#338 未統合ソース・機能の棚卸し",
     "status": "done",
-    "step": "既存LIP-001/003の下書き編集を一単位で実用化。保存/VMD/実PMXの代表検証とmain同期まで",
-    "design_doc": "docs/v05/LIP_SEGMENT_EDITOR_20261119_JA.md"
+    "step": "現行v0.5と移植元を照合し、既存7段階へ価値の高い候補を追加",
+    "design_doc": "docs/roadmap/STUDIO_PORT_INVENTORY_20261129_JA.md"
   },
   "next_steps": [
-    "順4の既承認PMX表情・口の残る実用経路を一単位で進める。境界/全モデル網羅へ拡張しない。読み確定・自然さの採否は別"
+    "順4のPMX口形候補の境界・長さと局所修正を1フレーズで検証し、同じ作品で表情・VMD・出力へつなぐ。#187/#338参照。"
   ],
   "unverified": [
-    "実歌詞54件の読み確定/新規採用/自然さ、全モデル/長尺/全条件、Linux native・全Tab/SR/200%。LIP003子音自動補正・順4全体、順3のEXR/他codec/旧ジョブ等は未完"
+    "実歌詞54件の読み確定・新規採用・自然さ、全モデル・長尺・全条件、Linux native・全Tab/SR/200%、基本候補を超える子音補正、順4全体と順3のEXR/他codec/旧ジョブ。",
+    "棚卸しは静的照合。候補の新規実装、ブラウザ・GPU・外部NLE・両MCPの新規機能試験、未照合の旧バックアップ/他PCは作業範囲外。"
   ],
   "blockers": [],
   "owner_questions": [],
@@ -27,6 +28,20 @@
     "docs/handoff/TESTING_GUIDE_JA.md"
   ],
   "history": [
+    {
+      "at": "2026-11-29T22:24:49+09:00",
+      "by": "codex",
+      "event": "done",
+      "head": "3f83ac5",
+      "text": "#338 v0.5と旧画面・動作ビューアー・姉妹ツールのソースを静的照合し、優先6件を既存順4〜7に追加。"
+    },
+    {
+      "at": "2026-11-29T22:19:22+09:00",
+      "by": "codex",
+      "event": "start",
+      "head": "98d57d7",
+      "text": "#338 未統合ソース・機能の棚卸し: 現行v0.5と移植元を照合し、既存7段階へ価値の高い候補を追加"
+    },
     {
       "at": "2026-11-19T17:33:02+09:00",
       "by": "codex",
@@ -222,20 +237,6 @@
       "event": "done",
       "head": "4acfa75",
       "text": "PR318/main bbd990eへPMX物理を統合。ローカルmain/8765の実ソース/登録版と既存Live制作画面を同期し利用者データ保持を確認。両OSと実PMXの限定検証記録を確定。"
-    },
-    {
-      "at": "2026-11-14T07:07:20+09:00",
-      "by": "codex",
-      "event": "start",
-      "head": "2d440a5",
-      "text": "MOTION-019/CAM-019：PMX物理のPR/main統合と制作画面同期: 全レビュー修正と両OS/実PMXの限定検証成功。PR差分・checkを確認してmainへ統合し利用環境を同期する。"
-    },
-    {
-      "at": "2026-11-14T07:07:19+09:00",
-      "by": "codex",
-      "event": "done",
-      "head": "2d440a5",
-      "text": "PMX物理をWindows/Ubuntu実Blender・CinemaOperator Bake/60F MP4、実PMX手動採用/MP4で限定検証。Win85/Ubuntu84+Win専用1skip、Node計算3/UI1/既存物理1、型成功。3視点の必須指摘を修正。"
     }
   ]
 }
